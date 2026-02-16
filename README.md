@@ -7,9 +7,9 @@ A production-ready service marketplace built with the MERN stack featuring secur
 
 ## 🔗 Live Links
 
-🌍 Live Website: https://your-live-link.com  
-💻 Client Repository: https://github.com/your-username/styledecor-client  
-🖥 Server Repository: https://github.com/your-username/styledecor-server  
+🌍 Live Website: https://benevolent-churros-058ead.netlify.app/
+💻 Client Repository:  https://github.com/RupomPB/style-decor-project-client
+🖥 Server Repository:   https://github.com/RupomPB/style-decor-project-server
 
 ---
 
