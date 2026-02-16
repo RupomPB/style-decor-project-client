@@ -1,69 +1,211 @@
-# [Project Name]
+# ✨ StyleDecor  
+### 🏡 Modern Interior Service Booking Platform (Full-Stack MERN Application)
 
-> A brief description of what this project does and who it's for.
+A production-ready service marketplace built with the MERN stack featuring secure authentication, dynamic booking management, and Stripe payment integration.
 
-## 🚀 Features
+---
 
-- **Feature 1**: Description of feature 1.
-- **Feature 2**: Description of feature 2.
-- **Feature 3**: Description of feature 3.
+## 🔗 Live Links
 
-## 🛠️ Technologies Used
+🌍 Live Website: https://your-live-link.com  
+💻 Client Repository: https://github.com/your-username/styledecor-client  
+🖥 Server Repository: https://github.com/your-username/styledecor-server  
 
-- [React](https://reactjs.org/)
-- [Vite](https://vitejs.dev/)
-- [Tailwind CSS](https://tailwindcss.com/)
-- [React Router](https://reactrouter.com/)
+---
 
-## 📦 Installation
+## 📌 Project Overview
 
-1. **Clone the repository**
+StyleDecor is a full-stack interior design & decoration service booking platform.  
+Users can explore services, view service details, book appointments, and complete secure online payments.
 
-   ```bash
-   git clone https://github.com/your-username/project-name.git
-   cd project-name
-   ```
+This project demonstrates:
 
-2. **Install dependencies**
+- Full MERN stack implementation  
+- Authentication & authorization  
+- Protected dashboard routes  
+- Booking system logic  
+- Stripe payment integration  
+- Production-ready deployment workflow  
 
-   ```bash
-   npm install
-   ```
+---
 
-3. **Set up environment variables**
+## 🏗 Application Architecture
 
-   Rename `.env.example` to `.env` and configure your variables.
+Client (React)  
+↓ REST API  
+Server (Node + Express)  
+↓  
+MongoDB Atlas  
+↓  
+Stripe Payment Gateway  
 
-   ```bash
-   cp .env.example .env
-   ```
+---
 
-## 🏃‍♂️ Usage
+## 🛠 Tech Stack
 
-Start the development server:
+### Frontend
+- React.js
+- React Router DOM
+- Tailwind CSS
+- React Hook Form
+- Axios
+- React Leaflet (Coverage Map)
+- Stripe Checkout
+- Context API
 
-```bash
-npm run dev
-```
+### Backend
+- Node.js
+- Express.js
+- MongoDB (Mongoose)
+- JWT Authentication
+- Stripe API
 
-Build for production:
+### Deployment
+- Client: Vercel / Netlify
+- Server: Render / Railway
+- Database: MongoDB Atlas
 
-```bash
-npm run build
-```
+---
+
+## 🚀 Core Features
+
+### 🔐 Authentication & Authorization
+- Email & password login/register
+- JWT-based authentication
+- Protected routes
+- Private dashboard access
+
+### 🛍 Service Module
+- Dynamic service listing
+- Service details page
+- Interactive coverage map
+- Responsive UI design
+
+### 📅 Booking System
+- “Book Now” modal from service page
+- Auto-filled user & service information
+- Select booking date & location
+- Store booking in MongoDB
+- Dashboard → My Bookings section
+- Booking status management
+
+### 💳 Stripe Payment Integration
+- Secure Stripe Checkout session
+- Redirect-based payment flow
+- PaymentSuccess confirmation page
+- Transaction ID display
+- Backend updates booking status to “Paid”
+- Paid badge in dashboard
+- Disable payment button after success
+
+---
+
+## 🔄 Complete Booking Flow
+
+1. User selects a service  
+2. Clicks “Book Now”  
+3. Booking modal opens  
+4. User selects date & location  
+5. Booking stored in database  
+6. User clicks Pay  
+7. Stripe Checkout session created  
+8. On successful payment → PaymentSuccess page  
+9. Backend updates booking status  
+10. Dashboard shows Paid status  
+
+---
 
 ## 📂 Project Structure
 
-```
-src/
-├── assets/         # Static assets (images, fonts)
-├── components/     # Reusable components
-├── layouts/        # Page layouts
-├── pages/          # Application pages
-├── routers/        # Routing configuration
-├── contexts/       # Global state contexts
-├── Hooks/          # Custom hooks
-├── Firebase/       # Firebase configuration
-├── Components/     # Shared UI components (Navbar, Footer, etc.)
+### Client
 
 ```
+src/
+ ├── components/
+ ├── pages/
+ ├── dashboard/
+ ├── routes/
+ ├── context/
+ └── utils/
+```
+
+### Server
+
+```
+server/
+ ├── routes/
+ ├── controllers/
+ ├── middleware/
+ ├── models/
+ └── config/
+```
+
+---
+
+## 🔐 Environment Variables
+
+### Client (.env)
+
+```
+VITE_API_URL=
+VITE_STRIPE_PUBLISHABLE_KEY=
+```
+
+### Server (.env)
+
+```
+PORT=
+MONGODB_URI=
+JWT_SECRET=
+STRIPE_SECRET_KEY=
+```
+
+---
+
+## ⚡ Performance & Optimization
+
+- Modular backend architecture
+- Secure JWT middleware validation
+- Optimized MongoDB queries
+- Clean reusable component structure
+- Lazy-loaded routes
+- Production-ready deployment setup
+
+---
+
+## 🧠 Learning Outcomes
+
+- Full-stack MERN architecture design
+- Secure authentication & authorization
+- Stripe payment gateway integration
+- REST API development
+- Dashboard state management
+- Protected route implementation
+- Real-world booking logic
+- Deployment & environment configuration
+
+---
+
+## 📈 Future Improvements
+
+- Admin dashboard
+- Role-based access control
+- Service review & rating system
+- Email notifications
+- Real-time booking updates
+- Analytics & reporting
+
+---
+
+## 👨‍💻 Developer
+
+Rupom PB  
+MERN Stack Developer  
+
+Focused on building scalable, secure, and production-ready web applications.
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub.
