@@ -7,8 +7,10 @@ A production-ready service marketplace built with the MERN stack featuring secur
 
 ## 🔗 Live Links
 
-🌍 Live Website: https://benevolent-churros-058ead.netlify.app/
-💻 Client Repository:  https://github.com/RupomPB/style-decor-project-client
+🌍 Live Website: https://benevolent-churros-058ead.netlify.app/ 
+
+💻 Client Repository:  https://github.com/RupomPB/style-decor-project-client 
+
 🖥 Server Repository:   https://github.com/RupomPB/style-decor-project-server
 
 ---
